@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ajoy Roy — Full-Stack Web Developer and Machine Learning Enthusiast">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b19" />
+      <stop offset="52%" stop-color="#0d1530" />
+      <stop offset="100%" stop-color="#141b3d" />
+    </linearGradient>
+    <radialGradient id="glow-cyan-dark" cx="82%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0d1530" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-indigo-dark" cx="22%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#070b19" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="fine-grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.45" />
+    </pattern>
+    <linearGradient id="grid-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85" />
+    </linearGradient>
+    <mask id="grid-mask-dark">
+      <rect width="1200" height="300" fill="url(#grid-fade-dark)" />
+    </mask>
+    <linearGradient id="hex-stroke-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="hex-fill-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#172044" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="url(#bg-dark)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="url(#fine-grid-dark)" mask="url(#grid-mask-dark)" />
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="url(#glow-indigo-dark)" />
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="url(#glow-cyan-dark)" />
+
+  <!-- Subtle SAR topographic contour lines -->
+  <g fill="none" stroke="#38bdf8" stroke-linecap="round">
+    <path d="M 520 300 C 610 220 710 250 820 175 C 930 100 1050 135 1200 48" stroke-opacity="0.08" stroke-width="1.2" />
+    <path d="M 580 300 C 665 235 760 265 865 190 C 970 115 1085 150 1200 78" stroke-opacity="0.07" stroke-width="1.1" />
+    <path d="M 650 300 C 730 250 815 275 915 208 C 1015 140 1115 170 1200 112" stroke-opacity="0.06" stroke-width="1" />
+    <path d="M 460 300 C 555 205 660 230 775 155 C 890 80 1010 110 1165 0" stroke-opacity="0.06" stroke-width="1" />
+  </g>
+
+  <!-- Corner registration ticks -->
+  <path d="M 24 40 L 24 24 L 40 24" fill="none" stroke="#334155" stroke-width="1.5" />
+  <path d="M 1160 24 L 1176 24 L 1176 40" fill="none" stroke="#334155" stroke-width="1.5" />
+  <path d="M 24 260 L 24 276 L 40 276" fill="none" stroke="#334155" stroke-width="1.5" />
+  <path d="M 1160 276 L 1176 276 L 1176 260" fill="none" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Right-side Hexagonal "AR" Monogram + Satellite Orbit Motif -->
+  <g transform="translate(990, 150)">
+    <!-- Inclined orbital ring -->
+    <ellipse cx="0" cy="0" rx="116" ry="42" transform="rotate(-24)" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="6 5" />
+    <ellipse cx="0" cy="0" rx="132" ry="52" transform="rotate(-24)" fill="none" stroke="#818cf8" stroke-opacity="0.18" stroke-width="1" />
+
+    <!-- Outer & inner architectural hexagons -->
+    <polygon points="0,-78 67.5,-39 67.5,39 0,78 -67.5,39 -67.5,-39" fill="url(#hex-fill-dark)" stroke="url(#hex-stroke-dark)" stroke-width="2.4" />
+    <polygon points="0,-66 57.2,-33 57.2,33 0,66 -57.2,33 -57.2,-33" fill="none" stroke="#334155" stroke-width="1.1" />
+
+    <!-- Geometric "A" + "R" monogram paths (crisp at all sizes) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Letter A (left) -->
+      <path d="M -38 22 L -20 -22 L -2 22" stroke="#f8fafc" stroke-width="4.2" />
+      <line x1="-31" y1="8" x2="-9" y2="8" stroke="#38bdf8" stroke-width="3.6" />
+      <!-- Letter R (right) -->
+      <path d="M 10 22 L 10 -22 L 26 -22 C 36 -22 39 -15 39 -9 C 39 -2 34 3 25 3 L 10 3" stroke="#f8fafc" stroke-width="4.2" />
+      <line x1="24" y1="3" x2="40" y2="22" stroke="#38bdf8" stroke-width="4.2" />
+    </g>
+
+    <!-- Orbital satellite node -->
+    <g transform="translate(92, -41)">
+      <circle cx="0" cy="0" r="8" fill="#38bdf8" fill-opacity="0.18" />
+      <circle cx="0" cy="0" r="4" fill="#38bdf8" />
+    </g>
+    <circle cx="-98" cy="44" r="2.8" fill="#818cf8" fill-opacity="0.85" />
+  </g>
+
+  <!-- Left-side crisp typography -->
+  <g>
+    <circle cx="77" cy="74" r="3.5" fill="#38bdf8" />
+    <text x="90" y="78" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2.2">SOFTWARE ENGINEERING · APPLIED ML</text>
+
+    <rect x="72" y="95" width="46" height="2.5" rx="1.25" fill="#38bdf8" />
+
+    <text x="72" y="154" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.8">Ajoy Roy</text>
+
+    <text x="72" y="194" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0.1">Full-Stack Web Developer  ·  Machine Learning Enthusiast</text>
+
+    <text x="72" y="230" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">B.Sc. (Hons) in Computer Science · Mymensingh Engineering College (University of Dhaka)</text>
+
+    <text x="72" y="266" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.8">github.com/Ajoy12roy   |   NASA Space Apps 2026 — Dancing with the SARs</text>
+  </g>
+</svg>
